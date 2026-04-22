@@ -1,0 +1,26 @@
+<div class="col-8">
+
+    <h1>Contacto</h1>
+
+    <!-- ALERT (oculta al inicio) -->
+    <div id="alerta" class="alert alert-success alert-dismissible fade show d-none" role="alert">
+        Mensaje enviado
+        <button type="button" class="btn-close" onclick="cerrarAlerta()"></button>
+    </div>
+
+    <!-- FORM -->
+    <form onsubmit="enviarMensaje(event)">
+        <div class="mb-3">
+            <label>Email</label>
+            <input type="email" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label>Mensaje</label>
+            <textarea class="form-control" required></textarea>
+        </div>
+
+        <button class="btn btn-primary">Enviar</button>
+    </form>
+
+</div>
